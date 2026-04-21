@@ -1,0 +1,11 @@
+/* Sidebar styles - mostly handled by Tailwind in component */
+
+.ml {
+  padding-left: 20px;
+  width: 100%;
+}
+
+.sidebar-title {
+  padding-left: 0;
+  width: 100%;
+}
