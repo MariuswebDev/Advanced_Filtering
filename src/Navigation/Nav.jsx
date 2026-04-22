@@ -18,13 +18,22 @@ const Nav = ({ query, handleInputChange }) => {
 
       {/* Icons */}
       <div className="flex items-center gap-6">
-        <a href="#" className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110">
+        <a
+          href="#"
+          className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110"
+        >
           <FiHeart size={20} />
         </a>
-        <a href="#" className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110">
+        <a
+          href="#"
+          className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110"
+        >
           <AiOutlineShoppingCart size={20} />
         </a>
-        <a href="#" className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110">
+        <a
+          href="#"
+          className="text-gray-600 hover:text-amber-600 transition transform hover:scale-110"
+        >
           <AiOutlineUserAdd size={20} />
         </a>
       </div>
